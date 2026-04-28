@@ -1,65 +1,99 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,40:161b22,100:238636&height=165&section=header&text=Prem%20Pradeep&fontSize=48&fontColor=f0f6fc&fontAlignY=36&animation=twinkling&desc=Product%20%E2%80%A2%20Tools%20%E2%80%A2%20Systems&descAlignY=56&descSize=15&descColor=8b949e&font=Inter" alt="Prem Pradeep header" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,35:161b22,100:238636&height=180&section=header&text=Prem%20Pradeep&fontSize=52&fontColor=f0f6fc&fontAlignY=35&animation=twinkling&desc=Product%20Strategy%20%E2%80%A2%20Decision%20Systems%20%E2%80%A2%20Applied%20Tools&descAlignY=56&descSize=16&descColor=8b949e&font=Inter" alt="Prem Pradeep header" />
+</p>
+
+<h2 align="center">Hi, I'm Prem 👋</h2>
+
+<p align="center">
+  <a href="https://www.prempradeep.com/"><img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&width=900&lines=Product+systems+thinker+building+decision+infrastructure;From+frameworks+to+instruments+to+working+software;Making+trade-offs+legible%2C+auditable%2C+and+reusable" alt="Typing tagline" /></a>
 </p>
 
 <p align="center">
-  <a href="https://www.prempradeep.com/"><img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=22&duration=3200&pause=900&color=58A6FF&center=true&vCenter=true&width=780&lines=Product+thinking%2C+externalized+into+reusable+systems;Frameworks+to+tools+to+code+to+faster+judgment;A+portfolio+of+decision+systems%2C+not+a+blog" alt="Animated tagline" /></a>
+  <a href="https://www.prempradeep.com/"><img src="https://img.shields.io/badge/Website-prempradeep.com-21262d?style=for-the-badge&logo=safari&logoColor=58A6FF" alt="Website" /></a>
+  <a href="https://www.linkedin.com/in/prempradeep/"><img src="https://img.shields.io/badge/LinkedIn-Prem%20Pradeep-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://orcid.org/0009-0009-4940-7884"><img src="https://img.shields.io/badge/ORCID-0009--0009--4940--7884-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" alt="ORCID" /></a>
+  <a href="https://github.com/prempradip"><img src="https://komarev.com/ghpvc/?username=prempradip&label=Profile%20Views&style=for-the-badge&color=0e1117" alt="Profile views" /></a>
 </p>
 
-<p align="center">
-  <strong>Thesis:</strong> Product judgment improves when thinking is <strong>externalized</strong> into frameworks, instruments, and code so teams can inspect, iterate, and reuse it.
-</p>
-
-<p align="center">
-  <a href="https://www.prempradeep.com/"><img src="https://img.shields.io/badge/Hub-prempradeep.com-21262d?style=for-the-badge&logo=safari&logoColor=58A6FF" alt="Website" /></a>
-  <a href="https://www.linkedin.com/in/prempradeep/"><img src="https://img.shields.io/badge/LinkedIn-Prem%20Pradeep-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://orcid.org/0009-0009-4940-7884"><img src="https://img.shields.io/badge/ORCID-0009--0009--4940--7884-a6ce39?style=for-the-badge&logo=orcid&logoColor=white" alt="ORCID" /></a>
-  <a href="https://github.com/prempradip"><img src="https://komarev.com/ghpvc/?username=prempradip&label=Profile%20views&color=0e1117&style=for-the-badge" alt="Profile views" /></a>
-</p>
-
-<br />
+---
 
 ## Who is Prem?
 
-Prem Pradeep is a product systems thinker focused on turning product judgment into repeatable assets: frameworks, tooling, and software experiments.  
-His work sits at the intersection of strategy, execution, and computation where qualitative product choices become inspectable artifacts.
+- I am a **product strategy and systems** practitioner focused on turning fuzzy product thinking into **concrete decision artifacts**.
+- I build **frameworks, assessments, and software tools** that teams can inspect, critique, and reuse.
+- I work on the bridge between **product judgment** and **computational execution**.
 
-<p align="center"><sub>He does not just describe product thinking. He operationalizes it.</sub></p>
+<p align="center">
+  <strong>Thesis:</strong> Product judgment improves when thinking is externalized into frameworks, instruments, and code.
+</p>
 
-## What he is building
+## What he is building now
 
-The public hub is structured as a portfolio of decision systems, each one designed to reduce ambiguity in product conversations.
-
-| Area | What is being built |
-|:-----|:--------------------|
-| **Planning** | User Story Generator, Product Roadmap Planner |
-| **Prioritization** | RICE / MoSCoW scoring, DVF exercises, advanced DVF economics |
-| **Discovery** | Jobs-to-be-Done workflows and demand framing tools |
-| **Measurement** | Product metrics dashboards and decision instrumentation |
-| **Governance** | PM competency and dark-pattern assessments |
-
-**SaaS verticals:** [Academic Micro SaaS](https://www.prempradeep.com/saas/academic-micro-saas) and [PreJoin IQ](https://www.prempradeep.com/saas/prejoin-iq)
+<table>
+  <tr>
+    <td width="50%">
+      <h3>Decision Systems Hub</h3>
+      <ul>
+        <li>User Story Generator</li>
+        <li>Roadmap Planner</li>
+        <li>Feature Prioritization (RICE, MoSCoW)</li>
+        <li>DVF and Advanced DVF economics</li>
+        <li>Jobs-to-be-Done tooling</li>
+      </ul>
+    </td>
+    <td width="50%">
+      <h3>Applied SaaS Verticals</h3>
+      <ul>
+        <li>Academic Micro SaaS</li>
+        <li>PreJoin IQ</li>
+        <li>Product Metrics Dashboard</li>
+        <li>PM Competency Assessment</li>
+        <li>Dark Patterns Website Assessment</li>
+      </ul>
+    </td>
+  </tr>
+</table>
 
 ## Operating model
 
-| Layer | Purpose | Surface |
-|:------|:--------|:--------|
-| **Cognitive** | Make trade-offs legible (DVF, JTBD, prioritization, metrics) | [Tools and assessments](https://www.prempradeep.com/) |
-| **Instrumental** | Convert abstractions into repeatable workflows | Auditable outputs and reusable templates |
-| **Computational** | Stress-test ideas with agents and thin vertical slices | Experimental repositories |
+| Layer | Role | Outcome |
+|:------|:-----|:--------|
+| **Cognitive** | Make trade-offs legible (DVF, JTBD, prioritization, metrics) | Shared product language |
+| **Instrumental** | Convert abstractions into repeatable workflows | Auditable outputs |
+| **Computational** | Stress-test ideas with agents and thin vertical slices | Feedback loops into strategy |
 
-<p align="center"><sub>Design rule: each layer composes with the next; frameworks feed tools, tools inform experiments, experiments refine frameworks.</sub></p>
+<p align="center"><sub>Design rule: frameworks feed tools, tools inform experiments, experiments sharpen the next framework revision.</sub></p>
 
-## Repository topology by intent
+## Product systems stack
 
-| Intent | Repository | Stack | Why it exists |
-|:-------|:-----------|:------|:--------------|
-| **Decision insight** | [`dvf-insight`](https://github.com/prempradip/dvf-insight) | TypeScript | Surface judgment signals in software |
-| **Economic framing** | [`wheel-wise-tco`](https://github.com/prempradip/wheel-wise-tco) | TypeScript | Make trade-off economics explicit |
-| **Agentic media** | [`AI-Meme-Agent`](https://github.com/prempradip/AI-Meme-Agent) | TypeScript | Constrained creative agent behavior |
-| **Information synthesis** | [`AI-news-researcher`](https://github.com/prempradip/AI-news-researcher) | Python | Retrieval and reasoning over noisy streams |
-| **Exploration surface** | [`prem-product-playground-98`](https://github.com/prempradip/prem-product-playground-98) | TypeScript | Sandboxed hypotheses and UI mechanics |
-| **Baseline control** | [`snake_game`](https://github.com/prempradip/snake_game) | HTML | Minimal loop and state machine baseline |
+**Core focus**
+<p align="left">
+  <img src="https://go-skill-icons.vercel.app/api/icons?i=figma" width="56" alt="Product design" />
+  <img src="https://go-skill-icons.vercel.app/api/icons?i=notion" width="56" alt="Notion" />
+  <img src="https://go-skill-icons.vercel.app/api/icons?i=sheets" width="56" alt="Google Sheets" />
+  <img src="https://go-skill-icons.vercel.app/api/icons?i=analytics" width="56" alt="Analytics" />
+  <img src="https://go-skill-icons.vercel.app/api/icons?i=jira" width="56" alt="Jira" />
+</p>
+
+**Implementation substrate**
+<p align="left">
+  <img src="https://go-skill-icons.vercel.app/api/icons?i=ts" width="56" alt="TypeScript" />
+  <img src="https://go-skill-icons.vercel.app/api/icons?i=react" width="56" alt="React" />
+  <img src="https://go-skill-icons.vercel.app/api/icons?i=next" width="56" alt="Next.js" />
+  <img src="https://go-skill-icons.vercel.app/api/icons?i=python" width="56" alt="Python" />
+  <img src="https://go-skill-icons.vercel.app/api/icons?i=postgresql" width="56" alt="PostgreSQL" />
+</p>
+
+## Repositories by intent
+
+| Intent | Repo | Why it matters |
+|:------|:-----|:---------------|
+| **Decision insight** | [`dvf-insight`](https://github.com/prempradip/dvf-insight) | Makes product judgment signals explicit in software |
+| **Economic framing** | [`wheel-wise-tco`](https://github.com/prempradip/wheel-wise-tco) | Surfaces cost and trade-off logic |
+| **Agentic media** | [`AI-Meme-Agent`](https://github.com/prempradip/AI-Meme-Agent) | Controlled creativity through bounded agent behavior |
+| **Information synthesis** | [`AI-news-researcher`](https://github.com/prempradip/AI-news-researcher) | Retrieval plus reasoning over noisy streams |
+| **Exploration surface** | [`prem-product-playground-98`](https://github.com/prempradip/prem-product-playground-98) | Sandbox for product hypotheses and UI mechanics |
+| **Baseline control** | [`snake_game`](https://github.com/prempradip/snake_game) | Minimal loop baseline for interaction logic |
 
 ## System map
 
@@ -70,32 +104,19 @@ flowchart LR
     A["Assessments"]
   end
   subgraph GH["GitHub experiments"]
-    D["Decision and economics\n(dvf-insight, wheel-wise-tco)"]
-    AI["Agents and research\n(AI-Meme-Agent, AI-news-researcher)"]
-    P["Playground and baseline\n(prem-product-playground-98, snake_game)"]
+    D["Decision and economics"]
+    R["Agents and research"]
+    P["Playground and baseline"]
   end
   F --> D
-  F --> AI
-  A --> AI
+  F --> R
+  A --> R
   D --> P
-  AI --> P
+  R --> P
 ```
 
-<p align="center"><sub>The hub encodes stable mental models; repositories test where those models break under automation and scale.</sub></p>
-
-## Implementation substrate
-
-<p align="center">
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML" />
-  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=0d1117" alt="React" />
-</p>
-
-<p align="center"><sub>TypeScript for typed boundaries and product tooling. Python for research and pipeline ergonomics. HTML for intentionally small problem surfaces.</sub></p>
-
 <details>
-<summary><strong>Telemetry</strong> - descriptive, not normative</summary>
+<summary><strong>Telemetry</strong> (descriptive, not normative)</summary>
 
 <p align="center">
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=prempradip&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true&count_private=true&title_color=58A6FF&icon_color=58A6FF" alt="GitHub stats" />
@@ -107,12 +128,12 @@ flowchart LR
 
 </details>
 
-<br />
+---
 
 <p align="center">
   <strong>Closing invariant:</strong> If an idea survives contact with <strong>structure</strong>, <strong>users</strong>, and <strong>code</strong>, it earns a place in the stack.
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:238636,100:0d1117&height=120&section=footer&fontSize=42&fontColor=f0f6fc&animation=twinkling" alt="Footer wave" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:238636,100:0d1117&height=130&section=footer&fontSize=40&fontColor=f0f6fc&animation=twinkling" alt="Footer wave" />
 </p>
